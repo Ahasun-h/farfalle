@@ -30,6 +30,8 @@ from backend.schemas import (
 from backend.utils import strtobool
 from backend.validators import validate_model
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 
